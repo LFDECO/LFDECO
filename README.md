@@ -44,11 +44,11 @@
 
 <!-- LEETCODE_SOLVES:START -->
 <ul>
+<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/0978-longest-turbulent-subarray"><b>0978-longest-turbulent-subarray</b></a></li>
+<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs"><b>2097-valid-arrangement-of-pairs</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/1202-smallest-string-with-swaps"><b>1202-smallest-string-with-swaps</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies"><b>1203-sort-items-by-groups-respecting-dependencies</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/1201-ugly-number-iii"><b>1201-ugly-number-iii</b></a></li>
-<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/1357-apply-discount-every-n-orders"><b>1357-apply-discount-every-n-orders</b></a></li>
-<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/2076-process-restricted-friend-requests"><b>2076-process-restricted-friend-requests</b></a></li>
 </ul>
 <!-- LEETCODE_SOLVES:END -->
 
