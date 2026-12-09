@@ -44,11 +44,11 @@
 
 <!-- LEETCODE_SOLVES:START -->
 <ul>
-<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/2256-minimum-average-difference"><b>2256-minimum-average-difference</b></a></li>
-<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters"><b>2086-minimum-number-of-food-buckets-to-feed-the-hamsters</b></a></li>
-<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/0918-maximum-sum-circular-subarray"><b>0918-maximum-sum-circular-subarray</b></a></li>
-<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/0978-longest-turbulent-subarray"><b>0978-longest-turbulent-subarray</b></a></li>
-<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs"><b>2097-valid-arrangement-of-pairs</b></a></li>
+<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/0067-add-binary"><b>0067-add-binary</b></a></li>
+<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/0867-transpose-matrix"><b>0867-transpose-matrix</b></a></li>
+<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/0202-happy-number"><b>0202-happy-number</b></a></li>
+<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/0191-number-of-1-bits"><b>0191-number-of-1-bits</b></a></li>
+<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/0190-reverse-bits"><b>0190-reverse-bits</b></a></li>
 </ul>
 <!-- LEETCODE_SOLVES:END -->
 
