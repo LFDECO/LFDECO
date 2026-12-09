@@ -44,11 +44,11 @@
 
 <!-- LEETCODE_SOLVES:START -->
 <ul>
+<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/2256-minimum-average-difference"><b>2256-minimum-average-difference</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters"><b>2086-minimum-number-of-food-buckets-to-feed-the-hamsters</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/0918-maximum-sum-circular-subarray"><b>0918-maximum-sum-circular-subarray</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/0978-longest-turbulent-subarray"><b>0978-longest-turbulent-subarray</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/2097-valid-arrangement-of-pairs"><b>2097-valid-arrangement-of-pairs</b></a></li>
-<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/1202-smallest-string-with-swaps"><b>1202-smallest-string-with-swaps</b></a></li>
 </ul>
 <!-- LEETCODE_SOLVES:END -->
 
