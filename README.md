@@ -44,11 +44,11 @@
 
 <!-- LEETCODE_SOLVES:START -->
 <ul>
+<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/2295-replace-elements-in-an-array"><b>2295-replace-elements-in-an-array</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/2000-reverse-prefix-of-word"><b>2000-reverse-prefix-of-word</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/1389-create-target-array-in-the-given-order"><b>1389-create-target-array-in-the-given-order</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/0300-longest-increasing-subsequence"><b>0300-longest-increasing-subsequence</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/0067-add-binary"><b>0067-add-binary</b></a></li>
-<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/0867-transpose-matrix"><b>0867-transpose-matrix</b></a></li>
 </ul>
 <!-- LEETCODE_SOLVES:END -->
 
