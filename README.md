@@ -44,11 +44,11 @@
 
 <!-- LEETCODE_SOLVES:START -->
 <ul>
+<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters"><b>3545-minimum-deletions-for-at-most-k-distinct-characters</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element"><b>3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land"><b>2088-count-fertile-pyramids-in-a-land</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/0322-coin-change"><b>0322-coin-change</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/3983-subsequence-after-one-replacement"><b>3983-subsequence-after-one-replacement</b></a></li>
-<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/2295-replace-elements-in-an-array"><b>2295-replace-elements-in-an-array</b></a></li>
 </ul>
 <!-- LEETCODE_SOLVES:END -->
 
