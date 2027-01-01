@@ -44,11 +44,11 @@
 
 <!-- LEETCODE_SOLVES:START -->
 <ul>
+<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/0278-first-bad-version"><b>0278-first-bad-version</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array"><b>2053-kth-distinct-string-in-an-array</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road"><b>3964-minimum-lights-to-illuminate-a-road</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/3894-traffic-signal-color"><b>3894-traffic-signal-color</b></a></li>
 <li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters"><b>3545-minimum-deletions-for-at-most-k-distinct-characters</b></a></li>
-<li><a href="https://github.com/LFDECO/Leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element"><b>3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element</b></a></li>
 </ul>
 <!-- LEETCODE_SOLVES:END -->
 
